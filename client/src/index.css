@@ -1,4 +1,10 @@
 @import "tailwindcss";
+@import "./cv/theme.css";
+
+/* En el panel, las pantallas de currículums usan el color de LinkGen. */
+:root {
+  --accent: #4f46e5;
+}
 
 @theme {
   --font-sans: "Archivo Variable", ui-sans-serif, system-ui, sans-serif;

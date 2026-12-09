@@ -119,7 +119,7 @@ export const RESERVED = [
   'www', 'app', 'mail', 'smtp', 'ftp', 'webmail', 'cpanel', 'ns1', 'ns2',
   // subdominios que ya existen en woditek.com (no se pueden usar como link de un cliente)
   'agenciaviajes', 'barberia', 'burger', 'carwash', 'colegio', 'concesionario', 'dentista', 'gimnasio',
-  'hotel', 'huaralshop', 'licoreria', 'marketpos', 'nfc', 'optica', 'portafolio', 'qr', 'restaurante', 'sunat',
+  'cv', 'hotel', 'huaralshop', 'licoreria', 'marketpos', 'nfc', 'optica', 'portafolio', 'qr', 'restaurante', 'sunat',
   'veterinaria', 'zapateria'
 ];
 
