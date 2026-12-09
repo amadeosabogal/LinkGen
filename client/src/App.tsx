@@ -5,7 +5,7 @@ import Viewer from './components/Viewer';
 const Admin = lazy(() => import('./admin/Admin'));
 
 export default function App() {
-  const isAdmin = location.pathname.replace(/\/+$/, '') === '/admin';
+  const isAdmin = /^\/admin(\/|$)/.test(location.pathname);
   if (!isAdmin) return <Viewer />;
   return (
     <Suspense fallback={<p className="p-8 text-slate-500">Cargando panel…</p>}>
